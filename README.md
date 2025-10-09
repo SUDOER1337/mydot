@@ -1,6 +1,6 @@
 # SUDOER1337's Dotfiles
 
-This is my personal dotfiles setup !
+This is my lazy dotfiles setup !
 
 The Waybar is based on [gdots](https://github.com/niksingh710/gdots)
 and alot of ohter people dotfiles that i regret cant remember
@@ -8,8 +8,8 @@ and alot of ohter people dotfiles that i regret cant remember
 ## 󰋩 Gallery
 
 ###  Hyprland Desktop
-![Idle](Screenshots/Idle.png)
-![Terminals](Screenshots/Kitty.png)  
+![Terminals](Screenshots/Kitty.png)
+![Hyprlock](Screenshots/Hyprlock.png)
 
 ---
 
@@ -31,10 +31,11 @@ Calculator and emoji picker
 ---
 
 #### Waybar and Swaync
-![Waybar](Screenshots/Waybar.png)  
+![Waybar](Screenshots/Waybar.png)
 ![Swaync](Screenshots/Swaync.png)
 
 -  [Hyprland](https://github.com/hyprwm/Hyprland)
+-  Hyprlock
 -  Waybar
 -  Kitty
 -  Swappy
@@ -51,9 +52,9 @@ something here are kinda specfic , like i have autostart for my custom mouse dri
 Feel free to borrow, fork or anything!  
  ⭐ if you find something useful
 
-##    Install
+##    Install stuff (Nerd-fonts , Hyprland , Waybar and stuff)
 ```bash
-paru -S hyprland swww waybar-git rofi-wayland rofi-bluetooth-git rofi-wifi-menu-git aurutils hyprpaper hyprlock hypridle hyprsunset hyprpolkitagent archlinux-xdg-menu
+paru -S nerd-fonts hyprland swww waybar-git rofi-wayland rofi-bluetooth-git rofi-wifi-menu-git aurutils hyprpaper hyprlock hypridle hyprsunset hyprpolkitagent archlinux-xdg-menu
 ```
 
 ```bash

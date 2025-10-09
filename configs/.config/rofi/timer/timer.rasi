@@ -59,15 +59,15 @@ window {
     fullscreen:                  false;
     height:                      35%;
     width:                       350px;
-    x-offset:                    -17px;
+    x-offset:                    0px;
     y-offset:                    0px;
 
     /* properties for all widgets */
     enabled:                     true;
     margin:                      0px;
     padding:                     0px;
-    border:                      0px solid;
-    border-radius:               17px;
+    border:                      2;
+    border-radius:               0;
     border-color:                @border-colour;
     cursor:                      "default";
     /* Backgroud Colors */
@@ -88,8 +88,8 @@ mainbox {
     spacing:                     10px;
     margin:                      0px;
     padding:                     40px;
-    border:                      0px solid;
-    border-radius:               0px 0px 0px 0px;
+    border: 0;
+    border-radius: 0;
     border-color:                @border-colour;
     background-color:            transparent;
     children:                    [ "inputbar", "message", "listview", "mode-switcher" ];
@@ -101,8 +101,8 @@ inputbar {
     spacing:                     10px;
     margin:                      0px;
     padding:                     0px;
-    border:                      0px solid;
-    border-radius:               8px;
+    border: 0;
+    border-radius: 0;
     border-color:                @border-colour;
     background-color:            transparent;
     text-color:                  @foreground-colour;
@@ -170,8 +170,8 @@ listview {
     spacing:                     6px;
     margin:                      0px;
     padding:                     0px;
-    border:                      0px solid;
-    border-radius:               0px;
+    border: 0;
+    border-radius: 0;
     border-color:                @border-colour;
     background-color:            transparent;
     text-color:                  @foreground-colour;
@@ -180,7 +180,7 @@ listview {
 scrollbar {
     handle-width:                5px ;
     handle-color:                @handle-colour;
-    border-radius:               8px;
+    border-radius: 0;
     background-color:            @alternate-background;
 }
 
@@ -190,8 +190,8 @@ element {
     spacing:                     10px;
     margin:                      0px;
     padding:                     10px;
-    border:                      0px solid;
-    border-radius:               5px;
+    border: 0;
+    border-radius: 0;
     border-color:                @border-colour;
     background-color:            transparent;
     text-color:                  @foreground-colour;
@@ -235,7 +235,7 @@ element alternate.active {
 }
 element-icon {
     background-color:            @background-colour;
-    border-radius:               5px;
+    border-radius: 0;
     padding:                     5px;
     text-color:                  inherit;
     size:                        20px;
@@ -256,8 +256,8 @@ mode-switcher{
     spacing:                     7px;
     margin:                      0px;
     padding:                     0px;
-    border:                      0px solid;
-    border-radius:               0px;
+    border: 0;
+    border-radius: 0;
     border-color:                @border-colour;
     background-color:            transparent;
     text-color:                  @foreground-colour;
@@ -265,8 +265,8 @@ mode-switcher{
 button {
 
     padding:                     15px;
-    border:                      0px solid;
-    border-radius:               4px;
+    border: 0;
+    border-radius: 0;
     border-color:                @border-colour;
     background-color:            @alternate-background;
     text-color:                  inherit;
@@ -282,16 +282,16 @@ message {
     enabled:                     true;
     margin:                      0px;
     padding:                     0px;
-    border:                      0px solid;
-    border-radius:               0px 0px 0px 0px;
+    border: 0;
+    border-radius: 0;
     border-color:                @border-colour;
     background-color:            transparent;
     text-color:                  @foreground-colour;
 }
 textbox {
     padding:                     8px;
-    border:                      0px solid;
-    border-radius:               4px;
+    border: 0;
+    border-radius: 0;
     border-color:                @border-colour;
     background-color:            @alternate-background;
     text-color:                  @foreground-colour;
@@ -304,8 +304,8 @@ textbox {
 }
 error-message {
     padding:                     10px;
-    border:                      0px solid;
-    border-radius:               4px;
+    border: 0;
+    border-radius: 0;
     border-color:                @border-colour;
     background-color:            @background-colour;
     text-color:                  @foreground-colour;

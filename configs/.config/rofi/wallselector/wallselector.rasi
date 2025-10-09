@@ -58,7 +58,7 @@ window {
     anchor:                      west;
     fullscreen:                  false;
     height:                      98%;
-    width:                       50%;
+    width:                       40%;
     x-offset:                    10px;
     y-offset:                    0px;
 
